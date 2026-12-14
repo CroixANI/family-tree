@@ -1,9 +1,8 @@
-# family-tree
+# Family Tree
 
-## Проверки перед pull request
-<!-- Впишите команды установки, тестов, линтера и сборки. -->
+Read README.md and docs/boundaries.md before continuing discovery. Keep public artifacts in English. Follow the user's language in conversation.
 
-## Правила для агентов
-- Изменения только через отдельную ветку и pull request.
-- Не сливать pull request, не включать auto-merge, не использовать --admin.
-- Не коммитить секреты, токены и .env.
+- Use a separate branch and pull request. Never merge, enable auto-merge or bypass protection.
+- Never commit secrets, tokens, environment files or real family records.
+- Use OpenSpec for changes. Preserve decision IDs and explicitly describe reversals.
+- Run npm ci and npm run check with Node.js 24, then git diff --check. No application tests exist yet.
