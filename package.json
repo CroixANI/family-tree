@@ -1,0 +1,1 @@
+{"name":"family-tree","private":true,"scripts":{"check":"openspec validate --all --strict"},"devDependencies":{"@fission-ai/openspec":"2.4.1"}}

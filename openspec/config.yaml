@@ -1,0 +1,5 @@
+schema: spec-driven
+context: |
+  Family-owned, private genealogy software in discovery. See docs/philosophy.md
+  and docs/boundaries.md. Write in English. Use synthetic data. Keep product
+  requirements independent of storage providers. MVP scope is pending.
