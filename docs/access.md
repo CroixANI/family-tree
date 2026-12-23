@@ -46,8 +46,36 @@ Reject corrupt, disguised and oversized images. Warn about probable duplicates, 
 
 ## Privacy and administration · Q109–119
 
-Members see the tree subject to family-wide visibility rules. Allow restricting exact birth dates, photos, biography and birthplace of living people. Default minors to names, connections and birth years only. Decide how to handle unknown age before launch. Defer per-person field exceptions. Allow hiding a person behind a placeholder.
+Members see the tree subject to family-wide visibility rules. Allow restricting exact birth dates, photos, biography and birthplace of living people. Default minors to names, connections and birth years only. Q217–235 below supersede the earlier deferral of individual exceptions. Allow hiding a person behind a placeholder.
 
 Authorize every page, API response, photo, thumbnail, PDF, history entry, backup and export. A copied URL confers no rights. Prevent indexing, private previews and anonymous access to files. Bundle assets locally. No default analytics, advertising, external embeds, automatic map requests or developer telemetry.
 
 Blocking is reversible. End sessions, deny re-entry, revoke outstanding invitations associated with the blocked account and suspend its open proposals. Preserve cards and previous authorship. Audit invitations, role changes, blocks, administrator appointments, privacy changes, backups and exports. Exclude secrets, biographies and searches or reading activity. Keep content history separate.
+
+## Concurrent edits (Q206–216)
+
+Merge independent fields and independent photo or relationship edits, then validate the whole batch. Escalate competing values, portrait or photo replacements, limits, disputed parent links and delete-versus-edit conflicts. Block cycles. Show original, current and proposed values. An administrator can resolve or return to the author with a comment. Record the decision, resolver and authorship. Preserve valid approvals for unaffected parts and publish atomically.
+
+Keep proposals on ordinarily deleted people for restoration or rejection. Purge clears associated proposals. Recheck duplicates before publication. Remember distinct pairs until relevant names, dates or relationships change. Mark identical changes already applied, preserving credit, sources and comments. Continue reviewing remaining edits.
+
+Suspend all pending work including approvals awaiting publication when authors lose editing rights. Administrators may resume review or reject in bulk. Invalidate former administrators' approvals on unpublished edits, retaining history and other valid approvals. Review only missing approvals.
+
+## Individual privacy (Q217–235, Q272)
+
+Layer independent restrictions over family rules. Administrators and linked people may immediately tighten visibility. Only the living person can lift their own restrictions, including after confirmed relinking. Blocking or account deletion preserves restrictions. Administrators and the person retain visibility. Explain that exception. Audit changes.
+
+Allow hiding names, exact dates, birth year and age, birthplace, photos, biography and external links. Keep relationships and show a neutral placeholder for hidden names. Explain inference from links and possible disclosure in prose or other people's photos. Enforce current restrictions across structured mentions, search, filters, graphs, history, diffs, previews, notifications and family or historical exports. Full administrator export remains available with a warning. Editors cannot propose hidden values. Existing proposals remain reviewable by administrators. Authors see status without restricted values.
+
+Apply configurable minor protections by default for uncertain age unless an administrator confirms adulthood without inventing dates. Respect date precision. At the threshold (default 18) notify administrators and the linked user. Keep protection until the linked user releases age restrictions, or an administrator does so when no account is linked. Death ends living and minor rules even for childhood deaths. Prompt review of individual restrictions and retain them by default.
+
+Preview affected counts and confirm before widening general visibility. Notify affected users only when actual visibility increases, in app and optionally by email.
+
+## Drafts and accounts (Q291–299)
+
+Autosave changed drafts to the server, show status, retry on reconnection, keep unsent changes in page memory and warn before leaving. Resume across devices. List personal drafts with modification times and delete controls. Count attachments toward quotas. Retain indefinitely by default with configurable cleanup and advance warning.
+
+Before submission only the author sees content through the application. Administrators see counts, size, last change and expiry. After demotion permit reading and deletion subject to current privacy, resume editing upon renewed rights and deny access while blocked.
+
+On self-deletion warn and offer Markdown download of accessible draft material. Remove drafts and exclusive attachments on deletion. Administrator-initiated deletion requires blocking and a cancellable 30-day wait. Email when configured, directing the user to contact an administrator. No special download link. Preserve people, relationships, attribution and submitted proposals. Suspended proposals require explicit resumption. Never return work to a deleted account.
+
+Never block or delete for inactivity. Administrators see last successful login, status, role and active session count without reading analytics.

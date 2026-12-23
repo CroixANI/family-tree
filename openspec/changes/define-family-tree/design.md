@@ -26,4 +26,4 @@ There is no production installation to migrate. Use isolated synthetic fixtures 
 
 ## Open Questions
 
-See [remaining discovery](../../../docs/boundaries.md#continue-discovery-here) and [history options](../../../docs/operations.md). Finalize MVP scope before committing to a storage architecture.
+See [remaining discovery](../../../docs/boundaries.md#continue-discovery-here) and [history options](../../../docs/operations.md). Test storage options against the [MVP criteria](../../../docs/mvp.md), including verified backups before publication, private drafts and restoration after total loss.

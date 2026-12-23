@@ -26,13 +26,13 @@ A correction, including an undo, is another reviewed change. For example, if rev
 
 Publish only validated changes. Readers see the previous complete revision until a new one is ready. On failure retain the last successful state and notify an administrator. When an upstream service is down, allow read-only access where current access rights can still be enforced. Never bypass identity checks.
 
-**Research hypothesis:** capture a recoverable checkpoint before each publication and switch the active revision after success. Compare full copies, snapshots referencing unchanged media, and change records with periodic backups. Measure restore time, retained bytes, deletion cost and failure behavior. A checkpoint on the same disk cannot cover loss of that disk. No specific implementation or retention interval is approved yet.
+**Research hypothesis:** capture a recoverable checkpoint before each publication and switch the active revision after success. Compare full copies, snapshots referencing unchanged media, and change records with periodic backups. Measure restore time, retained bytes, deletion cost and failure behavior. A checkpoint on the same disk cannot cover loss of that disk. Q149–173 define [backup and retention policy](recovery.md). Storage mechanics remain open.
 
 ## Portability and recovery · Q2, Q10, Q17, Q20, Q34–35, Q139, Q142
 
 Provide administrator download of a self-contained package with readable Markdown, stable IDs, relationships, media, burial information, GEDCOM, versioned manifest and recovery README. Organize person files in readable directories independent of kinship. Preserve relative references and record precision. Support lossless two-way Markdown exchange for family content. Report GEDCOM limitations during import and export. Defer repeat-import merging.
 
-Full migration should preserve permitted history and portable settings. Reconfigure credentials, active sessions, MFA and deployment-specific integrations securely. Test recovery on an empty instance after losing the original host. Plan for more than one administrator and independent recovery of infrastructure control. The detailed succession process remains open.
+Full migration should preserve permitted history and portable settings. Reconfigure credentials, active sessions, MFA and deployment-specific integrations securely. Test recovery on an empty instance after losing the original host. Plan for more than one administrator and independent recovery of infrastructure control. See [succession and recovery](recovery.md).
 
 ## Deletion · Q111, Q120.1–8
 
@@ -40,4 +40,4 @@ Distinguish reversible hiding, ordinary reviewed removal with history, and excep
 
 For purge operations require fresh MFA, an impact report, explicit confirmation and a second administrator's approval when available. Record the operation without retaining removed content. Cover current records, revisions, proposals, media, derived files, caches, artifacts, and controlled backups. Check results. Document provider limitations and copies outside family control.
 
-Start with a documented procedure and helper tooling. Plan a minimal deletion register to apply during older backup restores when a current register is available. Resolve recovery when it is unavailable before promising safe restoration. Indefinite retention of replaced photos is unnecessary. If Git is selected, address historical objects, PR references and other clones separately.
+Start with a documented procedure and helper tooling. Plan a minimal deletion register to apply during older backup restores when a current register is available. Q159 requires private review when the current register is unavailable. Indefinite retention of replaced photos is unnecessary. If Git is selected, address historical objects, PR references and other clones separately.

@@ -1,6 +1,6 @@
 # Decision boundaries and continuation guide
 
-Discovery paused after Q148. The linked requirements are accepted product direction across releases. The MVP, technology stack and visual design remain undecided. Question numbers preserve the decision trail. Later decisions take precedence.
+Decisions through Q300 define the [mission](philosophy.md), [MVP](mvp.md) and [deliberate limits](limits.md). Later decisions take precedence. Architecture and visual design remain open.
 
 ## What changed and why
 
@@ -22,14 +22,14 @@ Discovery paused after Q148. The linked requirements are accepted product direct
 - No disputed relationship states, inferred deaths or automatic grants of authority through kinship.
 - No guarantee of erasing copies already taken by others. No end-to-end encryption requirement for the initial release. Trusted infrastructure operators may have technical access.
 - No surveillance of family reading habits. No required cloud AI, mandatory paid domain, Kubernetes deployment or broad provider matrix.
-- Defer disconnected groups (Q40), merging people or trees (Q41), shared photo tagging (Q72), guest access, nested branch stewardship (Q62), full offline operation, burial maps, advanced branding and automated purge administration. Keep duplicate detection and review.
+- Defer disconnected groups (Q40), merging people or trees (Q41), shared photo tagging (Q72), guest access, nested branch stewardship (Q62), burial maps, advanced branding and automated purge administration. Keep duplicate detection and review.
 - Application licensing, demo photo rights and the cost of each cloud configuration still need review.
 
 ## Continue discovery here
 
-1. Resume with backups, recovery and succession. Distinguish application administrators from owners of hosting, identity, billing, domains and backup storage. Test loss of the only owner. Existing transfer mechanisms are preferred. A GitHub personal successor cannot inherit a private family repository through that feature. Google's inactivity mechanism shares selected data. Neither alone transfers the entire deployment.
-2. Define GEDCOM compatibility, handling of unsupported fields and media, and round-trip tests. Specify AI skill permissions and privacy boundaries.
-3. Agree on MVP scope and later releases. Keep a separate register of deliberately unsupported scenarios with reasons. Revisit the history questions in [operations](operations.md) before choosing storage.
+1. Reconcile [recovery](recovery.md) with private drafts (Q149, Q169, Q293). Decide what administrators can inspect or extract from backups and how ownership survives account replacement.
+2. Check how a restored instance establishes register freshness, handles stale access and avoids duplicate publication after a failed switch.
+3. Review licensing, demo rights and independent deployment costs.
 4. Run small OpenSpec research changes for storage, identity and MFA, hosting, media, publication, portability and timed installation. Compare total cost, user steps, licenses, recovery and exit paths. Record decisions before choosing a stack.
 5. Complete a separate UX and visual design phase before UI implementation. Validate with the founder's private tree, then refine installation before a public 1.0 release.
 

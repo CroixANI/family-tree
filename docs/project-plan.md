@@ -1,6 +1,6 @@
 # Project plan
 
-**Current stage: 01. Product Discovery.** Discovery is paused after Q148. The philosophy and local repository scaffolding were captured early to preserve decisions. This does not close discovery or commit the team to a release scope.
+**Discovery through Q300.** The [mission](philosophy.md), [MVP scope](mvp.md) and [limits](limits.md) are recorded. Technical research, architecture and design remain ahead.
 
 | Stage | Expected outcome |
 | --- | --- |

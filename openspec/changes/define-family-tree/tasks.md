@@ -5,9 +5,9 @@
 
 ## 2. Resume with the owner
 
-- [ ] 2.1 Agree on backup cadence, revision retention, recovery tests and succession.
-- [ ] 2.2 Resolve GEDCOM compatibility, AI boundaries, privacy exceptions and competing edits.
-- [ ] 2.3 Confirm MVP, deliberate exclusions and later releases.
+- [x] 2.1 Agree on backup cadence, revision retention, recovery tests and succession.
+- [x] 2.2 Resolve GEDCOM compatibility, AI boundaries, privacy exceptions and competing edits.
+- [x] 2.3 Confirm MVP, deliberate exclusions and later releases.
 
 ## 3. Prepare delivery
 

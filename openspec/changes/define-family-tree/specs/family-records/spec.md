@@ -20,3 +20,10 @@ The system SHALL support shared burial places and authorized printable direction
 #### Scenario: Offline visit
 - **WHEN** a member exports a permitted burial guide before losing connectivity
 - **THEN** the saved document includes known plot details, coordinates and ordered landmark photos without a network dependency
+
+### Requirement: Linked evidence and places
+The system SHALL support named external tree links, multiple optional sources per supported fact and searchable place aliases.
+
+#### Scenario: A relative appears in another private tree
+- **WHEN** an authorized visitor follows an approved tree link from a person card
+- **THEN** the destination opens separately with its own access checks and the source application neither fetches a preview nor synchronizes records
