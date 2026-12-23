@@ -1,5 +1,7 @@
 # Project philosophy
 
+**Mission (Q300).** Family Tree helps families preserve their history across generations, understand how relatives are connected and pass that knowledge on while retaining privacy, independence and control of their data.
+
 **Every instance belongs to its family.** The family controls access, hosting, identity configuration, records, backups and the ability to leave. The founder's family will be the first users. Their private records live separately from this public repository.
 
 We take inspiration from Omarchy's approach to installation and daily use.

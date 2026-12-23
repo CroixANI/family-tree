@@ -17,3 +17,24 @@ The system SHALL require identity-bound invitations after setup and enforce perm
 #### Scenario: A photo link is forwarded
 - **WHEN** a nonmember requests the exact URL of a private image
 - **THEN** no photo or identifying preview is returned
+
+### Requirement: Current privacy restrictions
+The system SHALL enforce current individual and family restrictions across reads, searches, proposals and history.
+
+#### Scenario: A subject hides a previously visible field
+- **WHEN** an editor revisits their pending proposal after the subject hides the field
+- **THEN** the editor can see the status but cannot read or edit restricted values
+
+### Requirement: Scoped agent access
+The system SHALL limit agent tokens to their issuing administrator and require human approval for publication.
+
+#### Scenario: Administrator loses privileges
+- **WHEN** a demoted administrator's Editor Skill attempts to submit a batch
+- **THEN** the revoked token fails and the Skill does not fall back to an interactive CLI session
+
+### Requirement: Private drafts
+The application SHALL restrict unsubmitted draft content to its author.
+
+#### Scenario: An editor becomes a reader
+- **WHEN** the former editor opens their drafts
+- **THEN** they can read permitted material and delete drafts but cannot edit or submit them

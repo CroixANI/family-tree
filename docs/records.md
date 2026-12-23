@@ -50,3 +50,11 @@ Optional fields include cemetery, country, town, address, section, row, plot, co
 Accept manual coordinates, map selection, confirmed photo GPS or device location with consent and estimated accuracy. Confirm before saving. Offer copy coordinates, system navigation, Google Maps, Apple Maps and OpenStreetMap. Send only coordinates on explicit action.
 
 Group burial places by country, town and cemetery. Provide a printable PDF for offline visits containing permitted names, grave and landmark photos in order, directions, plot details and coordinates.
+
+## Links, evidence and places (Q271.1–275, Q276–278, Q287–288)
+
+Support several named external URLs per person. Categories cover family trees, archival sources, biographies, memorials and other links. Show all permitted links on cards and a tree-link icon in list and graph. Open in a new tab. Validate URL format locally, leave destination review to administrators through normal approval and never fetch previews or synchronize. Destination authentication is independent. A protected deep link resumes at the requested person after authorized sign-in.
+
+Attach optional, multiple source descriptions and URLs to names, life facts, relationships and burial details. Accept oral testimony. Inherit fact privacy, track revisions, review changes and include sources in exchange subject to format and URL settings.
+
+Keep original place text plus optional modern name, coordinates and any number of searchable aliases. Search all names without automatic translation or external lookups.
