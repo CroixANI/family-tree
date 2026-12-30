@@ -82,3 +82,33 @@ The system SHALL preserve current access policy, privacy choices and unfinished 
 - **THEN** preserve current drafts, warn authors of conflicts and allow permitted download or deletion even for missing cards
 - **AND** retain proposals, comments and attribution, pause review and surface conflicts after revalidation for administrator resumption, return or rejection
 - **AND** pause queued publications until explicit administrator resumption or rejection, including bulk decisions
+
+### Requirement: Whole-tree rollback approval
+The system SHALL allow one active rollback request per tree and require a preview, fresh MFA and explicit confirmation. With multiple active administrators a second administrator SHALL approve, with no emergency bypass.
+
+#### Scenario: Another publication during review
+- **WHEN** a new revision is published while two administrators are reviewing a rollback
+- **THEN** refresh the impact preview and require both administrators to confirm again without suspending ordinary publications
+
+#### Scenario: Rejection or expiry
+- **WHEN** any administrator rejects the request or the seven-day request period expires
+- **THEN** close the request and require a new one for reconsideration
+- **AND** record expiry in the audit log when the period elapses
+
+#### Scenario: Administrator roster changes
+- **WHEN** active administrator membership changes during review
+- **THEN** cancel the request and audit the reason
+- **AND** require a new request under the current roster
+
+#### Scenario: One administrator remains
+- **WHEN** the number of active administrators drops from multiple to one
+- **THEN** notify current and directly affected former administrators and prohibit solo rollback for seven days before allowing sole confirmation
+
+### Requirement: Rollback history and missing media
+The system SHALL publish rollback as a new revision with the administrator, reason and source revision and preserve earlier history subject to current privacy and purge rules.
+
+#### Scenario: Historical image expired from storage
+- **WHEN** rolling revision 100 back to 90 with a historical photo unavailable in any accessible copy after retention expiry
+- **THEN** list the missing photo before requiring explicit acceptance of partial rollback
+- **AND** publish revision 101 with a missing-file placeholder and available metadata while retaining permitted comparisons with revisions 91–100
+- **AND** never restore purged files or purged metadata

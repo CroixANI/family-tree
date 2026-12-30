@@ -52,3 +52,15 @@ This restores family content while retaining current access and work. Apply the 
 - Q317–318 extend the exception for the sole administrator to every active administrator. Remove missing links, keep administrative access, notify all administrators and audit the exception.
 - Q319. Preserve current personal drafts and warn authors of possible conflicts when source data changes. If a card disappears, allow the author to download or delete the draft subject to current access and privacy.
 - Q320. Preserve current proposals, comments and authorship, including submissions after the rollback point. Pause review, revalidate against restored data and surface conflicts. Administrators may resume review, return work for revision or reject it.
+
+## Whole-tree rollback approval and history (Q321–330)
+
+Q321. Rolling revision 100 back to revision 90 publishes revision 101. Record the reason, administrator and source revision. Keep revisions 91–100 available for comparison subject to current privacy and permanent deletions.
+
+Q322–323, Q325. Require a preview, fresh MFA and explicit confirmation. With multiple active administrators require a second administrator's approval even in emergencies. Ordinary publications continue during review. If the published revision changes, show the updated impact and require both administrators to confirm again.
+
+Q324, Q328–329. Allow only one active request per tree. A rejection by any administrator closes it. Automatically close and audit requests that expire after seven days. After rejection or expiry, reconsideration requires a new request.
+
+Q326–327. Cancel any pending request when the active administrator roster changes and audit why. A sole administrator may confirm alone, except for seven days after a transition from multiple active administrators to one. Notify current administrators and directly affected former administrators of that transition.
+
+Q330. If retention has expired and no available copy contains a historical photo, list the missing file in the preview. Require explicit acceptance of partial rollback. Show a missing-file placeholder with available metadata. Never restore purged images or purged metadata.
