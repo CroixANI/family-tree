@@ -100,3 +100,17 @@ Q365–366. Once current data is protected, automatically copy available missing
 Q367–368. Temporarily protect local points awaiting transfer while external retention still calls for them. Warn administrators as capacity runs low. If current backups need the space, automatically thin the pending history across time periods, warn administrators and record irrecoverable gaps. Preserve dependencies, the last verified copy and active rollback protections. Report failure if safe rotation cannot make room.
 
 Q370. After a formal loss declaration under Q305, close the incident as “Destination lost” and stop automatic contact. Retain the failure history, reason for declaring loss, irrecoverable gaps and possible surviving copies. Keep warning about limited protection if no independent destination remains.
+
+## Connecting and retiring backup destinations (Q371–377)
+
+Q371–373. Show the connecting state and keep existing publication requirements until the current backup and purge register have been transferred and verified. Then activate any new publication requirement and automatically transfer available historical points under the destination's retention policy. From the first transfer of family data, include the destination in purge confirmations, update its register immediately and exclude purged data from further transfers.
+
+Q374–375. On cancellation stop transferring backups. After explicit confirmation delete only files created by this connection attempt and verify cleanup. If cleanup fails, show “Pending cleanup”, warn about possible remaining data, retry automatically and keep the destination in purge processing until verified clean or formally declared lost under Q305.
+
+Q376–377. When retiring an established destination, offer confirmed deletion or archive mode. Archives stop receiving new backups but remain available for recovery and purge register updates. Before deletion show the unique recovery points and their count, warn about irreversible loss and require fresh MFA and confirmation. By default transfer unique points elsewhere and wait for verification. Skipping preservation requires separate explicit confirmation.
+
+## Archive integrity (Q378–380)
+
+Q378. By default check archive access and purge register status monthly and perform full integrity checks annually. Allow administrators to configure both schedules independently and run checks manually.
+
+Q379–380. Respect permanent deletions. Automatically repair damaged files from verified copies only when identity is certain. Recheck integrity, notify administrators and audit the repair. Escalate ambiguous matches for manual resolution. When photos cannot be repaired, retain the original point, mark it partially damaged, list losses, record an incident and notify administrators. Allow partial recovery with the Q330 preview and explicit confirmation only when the tree remains structurally intact. Q334 still blocks whole-tree recovery from structural damage.

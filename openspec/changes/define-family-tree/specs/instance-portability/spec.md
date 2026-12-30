@@ -213,3 +213,45 @@ The system SHALL protect current data first and automatically transfer available
 - **THEN** temporarily protect them and warn administrators as capacity runs low
 - **AND** if current backups need space, automatically reduce historical detail across periods, warn administrators and record irrecoverable gaps
 - **AND** preserve the last verified copy, active rollback points and required dependencies even if the new backup must fail
+
+### Requirement: Connecting a backup destination
+The system SHALL enforce purge rules from the first transfer of family data and gate new publication requirements on verified current protection.
+
+#### Scenario: Purge during initial transfer
+- **WHEN** a purge starts while a destination is connecting and has received family data
+- **THEN** immediately update its register, require its confirmation and exclude purged data from further transfer
+- **AND** keep existing publication requirements until the current backup and register are verified there, then activate the new requirement and automatically transfer eligible history
+
+#### Scenario: Cancelled connection cannot be cleaned up
+- **WHEN** an administrator cancels setup and confirms cleanup but the destination is offline
+- **THEN** stop backups, warn about residual data and show pending cleanup
+- **AND** automatically retry removing only files created by this attempt and require purge participation until verified cleanup or formal loss
+
+### Requirement: Destination retirement
+The system SHALL offer archive mode or confirmed deletion when retiring an established destination.
+
+#### Scenario: Unique historical points remain
+- **WHEN** an administrator chooses deletion
+- **THEN** show unique points and their count, warn about irreversible loss and require fresh MFA and confirmation
+- **AND** transfer and verify unique points before deletion unless preservation is explicitly waived separately
+
+#### Scenario: An administrator chooses archive mode
+- **WHEN** a destination becomes an archive
+- **THEN** stop new backups, retain recovery access and continue purge register updates
+- **AND** default to monthly access and register checks and annual full integrity checks with independently configurable schedules and manual checks
+
+### Requirement: Archive repair
+The system SHALL respect permanent deletions and automatically repair damaged archive files only from verified identical copies.
+
+#### Scenario: An identical source is available
+- **WHEN** the archive can be repaired from a confirmed identical copy
+- **THEN** repair automatically, verify integrity again, notify administrators and audit the repair
+
+#### Scenario: Identity is uncertain
+- **WHEN** a candidate replacement cannot be confirmed identical
+- **THEN** require a manual decision before replacement
+
+#### Scenario: Historical photos cannot be repaired
+- **WHEN** an archive contains damaged photos with no surviving replacements
+- **THEN** retain the original point, mark partial damage, list losses, record an incident and notify administrators
+- **AND** require explicit acceptance after preview for partial recovery of an intact tree and block whole-tree recovery if structural data is damaged
