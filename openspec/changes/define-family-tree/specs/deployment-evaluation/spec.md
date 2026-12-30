@@ -78,3 +78,40 @@ Automated browser E2E tests SHALL run only in Chromium during nightly and releas
 #### Scenario: Stable release preparation
 - **WHEN** preparing a stable release
 - **THEN** run Chromium E2E, check other supported browsers manually and test on a real midrange smartphone
+
+### Requirement: Nightly frequency
+The project SHALL run nightly E2E after main changes and weekly during inactivity, returning to daily runs while regression, flaky test or infrastructure issues are open.
+
+#### Scenario: An unresolved issue on unchanged main
+- **WHEN** main is unchanged but a flaky test issue remains open
+- **THEN** run the nightly suite every night independently of the weekly performance schedule
+
+### Requirement: E2E failure classification
+CI SHALL retry individual failed tests up to twice within the current run and track confirmed regressions separately from flaky tests and infrastructure failures.
+
+#### Scenario: Regression and recovery
+- **WHEN** a test still fails after retries
+- **THEN** create or update one GitHub issue with the error, results and run link, block release and allow ongoing PR work
+- **AND** automatically close that issue and remove its block on the first successful nightly or release run where the affected test passes on its first attempt
+
+#### Scenario: Repeated recovery on retry
+- **WHEN** a test passes only on retry in three runs within 30 days or two consecutive runs
+- **THEN** open or reopen a nonblocking flaky test issue and automatically close it after five consecutive first-attempt passes
+
+#### Scenario: CI infrastructure prevents verification
+- **WHEN** the environment prevents test execution
+- **THEN** retry the run up to twice, file a separate infrastructure issue if failure persists and exclude infrastructure failures from flaky test statistics
+- **AND** require a successful release run before shipping
+
+### Requirement: E2E evidence
+CI SHALL use synthetic data and exclude secrets, tokens and sensitive information from artifacts.
+
+#### Scenario: Test diagnostics
+- **WHEN** a test fails
+- **THEN** collect logs, screenshots, HTML report, browser trace, console errors and failed request details
+- **AND** retain diagnostics for 7 days after retry recovery, 30 days for confirmed errors and 90 days for failed release runs, preserving issue summaries and history after expiry
+
+#### Scenario: Successful run
+- **WHEN** a nightly or release run succeeds
+- **THEN** record test count, duration, retries, browser version and commit ID
+- **AND** include the full successful HTML report in release materials only for release runs

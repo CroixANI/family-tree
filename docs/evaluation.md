@@ -42,3 +42,17 @@ Q424–427. Run lightweight performance checks on each pull request. Run full me
 Support the two latest major versions of Chrome, Edge, Firefox and Safari, including Android Chrome and iOS Safari. Aim to preserve basic browsing and person cards in older browsers. Detect actual capabilities, disable incompatible features and offer alternatives such as the list when the graph is unavailable. If mandatory security protections cannot be enforced, deny access to family data and explain why.
 
 Q430 limits automated browser compatibility testing to Chromium. Run the E2E suite only in nightly and release runs. Pull requests and weekly performance checks do not trigger E2E. Check the other supported browsers manually before stable releases.
+
+## Nightly and release E2E results (Q431–440)
+
+Q437 refines Q430. Run the nightly suite when main changes. If unchanged, run it once a week. While any regression, flaky test or CI infrastructure issue remains open, run nightly even without changes. Release runs remain mandatory.
+
+| Outcome | Response |
+| --- | --- |
+| Confirmed regression (Q431–432, Q435) | Retry a failed test up to twice within the run. If it still fails, open a GitHub issue with the error, results and run link. Update the existing issue on recurrence. Continue PR work but block release. Automatically close the issue and lift its block after the first successful nightly or release run where that test passes on its first attempt. |
+| Flaky test (Q432–434) | Count runs where a test passes only on retry. After three such runs in 30 days or two consecutive such runs, open a nonblocking issue or reopen the previous one. Close automatically after five consecutive first-attempt passes. |
+| Infrastructure failure (Q436) | Retry the affected run up to twice. If the problem persists, open a separate infrastructure issue. Exclude these failures from test instability statistics. Require a successful release run before shipping. |
+
+Q438–439. For failed tests collect logs, screenshots, an HTML report, browser traces, console errors and failed request details. Use synthetic data only and exclude secrets, tokens and sensitive information. Retain diagnostics for 7 days for failures resolved on retry, 30 days for confirmed errors and 90 days for failed release runs. Preserve the error summary and history in the issue beyond artifact expiry.
+
+Q440. For successful runs record the test count, duration, retries, browser version and commit ID. Keep this summary for successful nightly runs and include the full HTML report in successful release materials. Retry diagnostics retain their own expiry even when the run succeeds.

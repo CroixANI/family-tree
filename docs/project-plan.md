@@ -1,6 +1,6 @@
 # Project plan
 
-**Discovery through Q430.** The [mission](philosophy.md), [MVP scope](mvp.md) and [limits](limits.md) are recorded. Technical research, architecture and design remain ahead.
+**Discovery through Q440.** The [mission](philosophy.md), [MVP scope](mvp.md) and [limits](limits.md) are recorded. Technical research, architecture and design remain ahead.
 
 | Stage | Expected outcome |
 | --- | --- |

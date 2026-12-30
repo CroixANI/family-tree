@@ -1,6 +1,6 @@
 # Decision boundaries and continuation guide
 
-Decisions through Q430 define the [mission](philosophy.md), [MVP](mvp.md) and [deliberate limits](limits.md). Later decisions take precedence. Architecture and visual design remain open.
+Decisions through Q440 define the [mission](philosophy.md), [MVP](mvp.md) and [deliberate limits](limits.md). Later decisions take precedence. Architecture and visual design remain open.
 
 ## What changed and why
 
@@ -29,7 +29,7 @@ Decisions through Q430 define the [mission](philosophy.md), [MVP](mvp.md) and [d
 
 ## Continue discovery here
 
-1. Continue with Q431. Decide how nightly E2E failures affect subsequent work. See [evaluation criteria](evaluation.md) for Q411–430.
+1. Continue with Q441. Decide when to close an infrastructure issue after CI recovers. See [evaluation criteria](evaluation.md) for Q411–440.
 2. See [recovery](recovery.md) and [access](access.md) for Q301–380. Distinguish full recovery from intentional content rollback.
 3. Follow [project governance](governance.md) for Q381–410. Review demo rights and independent deployment costs.
 4. Run small OpenSpec research changes for storage, identity and MFA, hosting, media, publication, portability and timed installation. Compare total cost, user steps, licenses, recovery and exit paths. Record decisions before choosing a stack.
