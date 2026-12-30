@@ -1,14 +1,14 @@
 # Project plan
 
-**Discovery through Q300.** The [mission](philosophy.md), [MVP scope](mvp.md) and [limits](limits.md) are recorded. Technical research, architecture and design remain ahead.
+**Discovery through Q448.** The [mission](philosophy.md), [MVP scope](mvp.md) and [limits](limits.md) are recorded. General discovery is paused. Start with the [personal version plan](personal-version.md) before writing code.
 
 | Stage | Expected outcome |
 | --- | --- |
-| 01. Product Discovery | **We are here.** Finish [outstanding decisions](boundaries.md#continue-discovery-here) and confirm shared understanding. |
+| 01. Product Discovery | Baseline recorded through Q448. Reopen decisions only for concrete delivery needs. |
 | 02. Product Vision & Principles | Review the [project philosophy](philosophy.md) against the needs of ordinary families. |
-| 03. MVP Definition | Choose a small first usable release. Record exclusions and acceptance scenarios. |
+| 03. MVP Definition | **We are here.** Confirm the personal milestone within the agreed family release scope. |
 | 04. Repository & OpenSpec | Establish public governance, license, checks and a specification-driven workflow. |
-| 05. Technical Research | Prototype the risky assumptions and measure setup time, cost and recovery. |
+| 05. Technical Research | After pre-code review, prototype the risky assumptions and measure setup time, cost and recovery. |
 | 06. Architecture Decisions | Record choices, rejected alternatives, trade-offs and migration paths. |
 | 07. UX & Visual Design | Agree on information architecture, flows, prototypes, visual direction, accessibility and components before building the UI. |
 | 08. Implementation | Deliver small tested OpenSpec changes across local and cloud installations. |

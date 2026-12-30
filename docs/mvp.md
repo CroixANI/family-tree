@@ -1,5 +1,7 @@
 # First family release
 
+The [personal version](personal-version.md) comes first. The scope below remains the full family target.
+
 ## Scope (Q236–259)
 
 Start with the founder's family using the UI and agents. Support independent deployment from the outset. This is a target, not a feature availability list.

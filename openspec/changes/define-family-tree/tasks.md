@@ -14,3 +14,8 @@
 - [ ] 3.1 Split approved scope into targeted OpenSpec changes and research experiments.
 - [ ] 3.2 Review architecture evidence and separate UX prototypes with the owner.
 - [ ] 3.3 Verify delivered behavior before representing any capability as implemented.
+
+- [ ] 3.4 Verify license and contribution files, GitHub access restrictions, private reporting and CI license checks against Q381–390.
+- [ ] 3.5 Agree on the first personal workflow, exclusions and evidence required before real records.
+- [ ] 3.6 Review application architecture, stack, code boundaries, UX and AI development environment before coding.
+- [ ] 3.7 Define the first testable increment in a narrow OpenSpec change and map deferred scope to family and public release milestones.

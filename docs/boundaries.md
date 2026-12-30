@@ -1,6 +1,6 @@
 # Decision boundaries and continuation guide
 
-Decisions through Q300 define the [mission](philosophy.md), [MVP](mvp.md) and [deliberate limits](limits.md). Later decisions take precedence. Architecture and visual design remain open.
+Decisions through Q448 define the [mission](philosophy.md), [MVP](mvp.md) and [deliberate limits](limits.md). Later decisions take precedence. Architecture and visual design remain open.
 
 ## What changed and why
 
@@ -15,6 +15,9 @@ Decisions through Q300 define the [mission](philosophy.md), [MVP](mvp.md) and [d
 | Q63–71 | No cause-of-death field. Store optimized photos by default. Keep approved GPS only for burial images. |
 | Q104, Q118 | No self-registration. Deployment owner claims the first account securely. Administrator MFA is mandatory. |
 | Q123, Q132, Q134 | Target 5–10 minutes with prerequisites ready. Separate software deployment from content publication. No canary traffic split. |
+| Q381–382 | Q384 replaces source-sharing and documentation share-alike requirements with MIT for project-owned materials. Q383 still applies to third-party demo assets. |
+| Q406, Q408 | Q409 replaces single-key emergency authority with approval by two of three independent recovery keys. Q410 provides a local fallback after loss of quorum. |
+| Q442 | Q448 replaces daily CI monitoring with hourly checks to detect late and queued runs promptly. |
 
 ## Intentional limits
 
@@ -23,14 +26,14 @@ Decisions through Q300 define the [mission](philosophy.md), [MVP](mvp.md) and [d
 - No guarantee of erasing copies already taken by others. No end-to-end encryption requirement for the initial release. Trusted infrastructure operators may have technical access.
 - No surveillance of family reading habits. No required cloud AI, mandatory paid domain, Kubernetes deployment or broad provider matrix.
 - Defer disconnected groups (Q40), merging people or trees (Q41), shared photo tagging (Q72), guest access, nested branch stewardship (Q62), burial maps, advanced branding and automated purge administration. Keep duplicate detection and review.
-- Application licensing, demo photo rights and the cost of each cloud configuration still need review.
+- Verify rights for each demo asset and review the cost of each cloud configuration.
 
 ## Continue discovery here
 
-1. Reconcile [recovery](recovery.md) with private drafts (Q149, Q169, Q293). Decide what administrators can inspect or extract from backups and how ownership survives account replacement.
-2. Check how a restored instance establishes register freshness, handles stale access and avoids duplicate publication after a failed switch.
-3. Review licensing, demo rights and independent deployment costs.
-4. Run small OpenSpec research changes for storage, identity and MFA, hosting, media, publication, portability and timed installation. Compare total cost, user steps, licenses, recovery and exit paths. Record decisions before choosing a stack.
+1. Stop general grilling at Q448. Start with the [personal version](personal-version.md), including the deferred questions. Reserve Q449 for the next agreed decision.
+2. See [recovery](recovery.md) and [access](access.md) for Q301–380. Distinguish full recovery from intentional content rollback.
+3. Follow [project governance](governance.md) for Q381–410. Review demo rights and independent deployment costs.
+4. Compare architecture and stack options on paper first. Plan targeted OpenSpec changes. Defer executable experiments until the pre-code review is complete.
 5. Complete a separate UX and visual design phase before UI implementation. Validate with the founder's private tree, then refine installation before a public 1.0 release.
 
 The prior list-view demo is a reference for interactions and a possible Royal Family fixture. Its Eleventy build embeds tree data in HTML and emits image files. Do not publish private records through that pipeline.

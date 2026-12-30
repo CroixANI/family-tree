@@ -79,3 +79,29 @@ Before submission only the author sees content through the application. Administ
 On self-deletion warn and offer Markdown download of accessible draft material. Remove drafts and exclusive attachments on deletion. Administrator-initiated deletion requires blocking and a cancellable 30-day wait. Email when configured, directing the user to contact an administrator. No special download link. Preserve people, relationships, attribution and submitted proposals. Suspended proposals require explicit resumption. Never return work to a deleted account.
 
 Never block or delete for inactivity. Administrators see last successful login, status, role and active session count without reading analytics.
+
+## Draft recovery (Q301–302)
+
+Q301 narrows Q169 without excluding drafts from backups (Q149). During application inspection and extraction, Q293 still applies. Other users, including administrators, cannot read unsubmitted content. After restoration only a verified author may regain access, subject to current restrictions. Explain that anyone holding a decrypted backup can technically read it outside the application.
+
+Q302 requires a separate audited administrator action to transfer draft access to a replacement account after verifying the author's identity and completing fresh administrator MFA. Linking the same person card alone is insufficient. The administrator cannot inspect the drafts during transfer. This applies to a surviving account's drafts. See [recovery](recovery.md) for permanent deletions and content rollback.
+
+## Proposing work again after rollback (Q344–350)
+
+Q344–345. Let an author choose cards, fields, photos and relationships from their rolled-back contributions to create an editable personal draft. Identify required dependencies and ask before including them. Check current permissions, privacy, conflicts and permanent deletions. Use ordinary review before publication.
+
+Q346–347. Only include another author's work as an accessible, necessary dependency. Keep original credit and record the person proposing it again separately. If a likely match has a different ID, let the author compare permitted data and explicitly confirm attaching materials to the existing person. Highlight the reassignment separately for administrator review. This does not merge cards.
+
+Q348–349. At submission, link proposals restoring the same historical card and alert the submitting author. Under current privacy rules show only the other author's name, proposal status and shared dependencies. Keep unpublished values, photos, comments and unrelated changes private. Once one proposal publishes, remove identical restored items from the other's pending changes, retain credit and remaining work, and route differences through ordinary conflict handling.
+
+Q350. Keep a linked proposal under review when its counterpart is rejected. Recheck shared dependencies and flag the rejection to the administrator. Require separate review of any shared dependency implicated by the rejection.
+
+## Administrative history and retention (Q354–358)
+
+New administrators can inspect all retained administrative history, including earlier decisions, reasons and retained rollback corrections. Enforce current privacy, retention periods and permanent deletions. This access does not expose private drafts.
+
+Keep critical events indefinitely, including authority and privacy changes, permanent deletions, restores, rollbacks and retention policy changes. Permanent deletion rules take precedence. Keep noncritical events such as successful scheduled backups, invitations and routine integrity checks for one year by default. Administrators may configure this period.
+
+Before shortening retention, preview the number of affected entries, require fresh administrator MFA and explicit confirmation, then notify all administrators. Keep the existing policy in force for seven days before applying the reduction. During this window any active administrator may cancel with a mandatory reason. Audit the cancellation and notify the other administrators. See [recovery](recovery.md) for restored logs and pending reductions.
+
+Q361. If the initiator loses administrator privileges while a reduction is pending, automatically cancel it, audit the reason and notify all current administrators. A new reduction requires a new request.
