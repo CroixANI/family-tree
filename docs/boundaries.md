@@ -1,6 +1,6 @@
 # Decision boundaries and continuation guide
 
-Decisions through Q330 define the [mission](philosophy.md), [MVP](mvp.md) and [deliberate limits](limits.md). Later decisions take precedence. Architecture and visual design remain open.
+Decisions through Q340 define the [mission](philosophy.md), [MVP](mvp.md) and [deliberate limits](limits.md). Later decisions take precedence. Architecture and visual design remain open.
 
 ## What changed and why
 
@@ -27,8 +27,8 @@ Decisions through Q330 define the [mission](philosophy.md), [MVP](mvp.md) and [d
 
 ## Continue discovery here
 
-1. Continue with Q331. Decide what happens if a listed historical photo becomes unavailable after the rollback preview but before execution.
-2. See [recovery](recovery.md) and [access](access.md) for Q301–330. Distinguish full recovery from intentional content rollback.
+1. Continue with Q341. Decide whether corrections from explicitly rejected rollback requests may be reused.
+2. See [recovery](recovery.md) and [access](access.md) for Q301–340. Distinguish full recovery from intentional content rollback.
 3. Review licensing, demo rights and independent deployment costs.
 4. Run small OpenSpec research changes for storage, identity and MFA, hosting, media, publication, portability and timed installation. Compare total cost, user steps, licenses, recovery and exit paths. Record decisions before choosing a stack.
 5. Complete a separate UX and visual design phase before UI implementation. Validate with the founder's private tree, then refine installation before a public 1.0 release.

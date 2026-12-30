@@ -64,3 +64,13 @@ Q324, Q328–329. Allow only one active request per tree. A rejection by any adm
 Q326–327. Cancel any pending request when the active administrator roster changes and audit why. A sole administrator may confirm alone, except for seven days after a transition from multiple active administrators to one. Notify current administrators and directly affected former administrators of that transition.
 
 Q330. If retention has expired and no available copy contains a historical photo, list the missing file in the preview. Require explicit acceptance of partial rollback. Show a missing-file placeholder with available metadata. Never restore purged images or purged metadata.
+
+## Preparing a rollback (Q331–340)
+
+Q331–332. While a request is active, protect required photos from automatic cleanup and the selected recovery point and its dependencies from rotation. Warn administrators about resulting capacity shortages. Permanent deletion takes priority. If a photo becomes unavailable after preview, refresh the impact and require renewed confirmation. Release these temporary protections when the request completes, expires, is rejected or is cancelled.
+
+Q333–335. A published revision can be reconstructed from history without a retained backup of that revision. Verify its integrity and apply the current purge register. If structural history is damaged or applying permanent deletions breaks tree integrity, block whole-tree rollback, explain the problem and suggest the nearest intact eligible revisions. Individual intact records can still go through ordinary review. Q330 covers missing photos separately.
+
+Q336–338. Validate the candidate against current rules. Only allow corrections needed to resolve blocking validation errors in otherwise intact historical data. Leave warnings and unrelated edits for ordinary proposals. Show corrections in the rollback review and record them in published history. If the second administrator edits a correction, invalidate the initiator's confirmation and require the initiator to review and approve the revised candidate again.
+
+Q339–340. The seven days run from request creation. Edits and repeated reviews never extend the deadline. After expiry retain corrections for 30 days for optional reuse in a new request targeting the same historical revision. Recheck applicability, current permissions and the purge register. Require fresh approvals. Retaining corrections does not extend protection of photos or backups.

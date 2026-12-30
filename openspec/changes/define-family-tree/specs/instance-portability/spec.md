@@ -112,3 +112,37 @@ The system SHALL publish rollback as a new revision with the administrator, reas
 - **THEN** list the missing photo before requiring explicit acceptance of partial rollback
 - **AND** publish revision 101 with a missing-file placeholder and available metadata while retaining permitted comparisons with revisions 91–100
 - **AND** never restore purged files or purged metadata
+
+### Requirement: Rollback source protection
+The system SHALL protect required photos, the selected recovery point and its dependencies from routine cleanup and rotation while a rollback request is active.
+
+#### Scenario: Source material changes during review
+- **WHEN** a required photo becomes unavailable after preview, including through permanent deletion
+- **THEN** honor permanent deletion, update the preview and require renewed confirmation
+
+#### Scenario: Temporary protection ends
+- **WHEN** the request completes, expires, is cancelled or is rejected
+- **THEN** release its temporary protections even if corrections remain available for reuse
+
+### Requirement: Reconstruction and validation
+The system SHALL support rollback to reliably reconstructible published revisions and enforce structural integrity, permanent deletions and current validation rules.
+
+#### Scenario: No retained backup of the selected revision
+- **WHEN** history reconstructs the revision reliably and the tree remains intact after applying the purge register
+- **THEN** allow rollback preparation subject to validation and the missing-photo rules
+
+#### Scenario: Structural damage
+- **WHEN** history is structurally incomplete or applying the purge register breaks tree integrity
+- **THEN** block whole-tree rollback, explain the failure and suggest the nearest eligible intact revisions
+
+#### Scenario: A reviewer corrects a blocking error
+- **WHEN** the second administrator revises a correction required by current validation
+- **THEN** invalidate the initiator's confirmation and require renewed review and approval by the initiator
+- **AND** include corrections in the preview and published history and exclude unrelated edits and warning-only fixes
+
+### Requirement: Expired rollback corrections
+The system SHALL expire requests seven days after creation regardless of edits or repeated reviews and retain corrections for 30 days after expiry.
+
+#### Scenario: Reusing corrections after expiry
+- **WHEN** an administrator chooses to reuse retained corrections within that period
+- **THEN** require a new request for the same historical revision, recheck applicability, permissions and the purge register and obtain all approvals again
