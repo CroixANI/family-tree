@@ -95,3 +95,11 @@ Q346–347. Only include another author's work as an accessible, necessary depen
 Q348–349. At submission, link proposals restoring the same historical card and alert the submitting author. Under current privacy rules show only the other author's name, proposal status and shared dependencies. Keep unpublished values, photos, comments and unrelated changes private. Once one proposal publishes, remove identical restored items from the other's pending changes, retain credit and remaining work, and route differences through ordinary conflict handling.
 
 Q350. Keep a linked proposal under review when its counterpart is rejected. Recheck shared dependencies and flag the rejection to the administrator. Require separate review of any shared dependency implicated by the rejection.
+
+## Administrative history and retention (Q354–358)
+
+New administrators can inspect all retained administrative history, including earlier decisions, reasons and retained rollback corrections. Enforce current privacy, retention periods and permanent deletions. This access does not expose private drafts.
+
+Keep critical events indefinitely, including authority and privacy changes, permanent deletions, restores, rollbacks and retention policy changes. Permanent deletion rules take precedence. Keep noncritical events such as successful scheduled backups, invitations and routine integrity checks for one year by default. Administrators may configure this period.
+
+Before shortening retention, preview the number of affected entries, require fresh administrator MFA and explicit confirmation, then notify all administrators. Keep the existing policy in force for seven days before applying the reduction. During this window any active administrator may cancel with a mandatory reason. Audit the cancellation and notify the other administrators. See [recovery](recovery.md) for restored logs and pending reductions.

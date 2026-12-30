@@ -80,3 +80,11 @@ Q339–340. The seven days run from request creation. Edits and repeated reviews
 Q341–342. A rejecting administrator must explain the decision in free text. Keep the reason in the request history for administrators. Extend Q340 to rejection. Retain corrections for 30 days after rejection and show the prior reason when reusing them for the same revision. Repeat all checks and approvals in a new request.
 
 Q343. After a successful rollback notify all active users without personal details or confidential reasons. Give affected authors a separate view of the impact on their own work subject to current privacy. See [family access](access.md) for proposing selected changes again.
+
+## Rollback withdrawal and cancellation (Q351–353)
+
+Only the initiator may withdraw an active request. Other administrators can reject it with a reason (Q342). After withdrawal or automatic cancellation due to a change in administrators, retain corrections for 30 days under Q340. Reuse requires a new request for the same revision, fresh checks and new approvals. Highlight corrections by former administrators and require current administrators to review them separately.
+
+## Restoring the audit log (Q359–360)
+
+Before reopening, apply the [effective retention policy](access.md) to the original event dates. Exclude expired noncritical entries and preserve critical events subject to permanent deletion rules. If a reduction was still pending in the backup, use the previous policy for this cleanup. Restart the full seven-day cancellation window after recovery and notify all administrators again, even if the original deadline passed during downtime.

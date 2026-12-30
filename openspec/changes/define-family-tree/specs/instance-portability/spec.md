@@ -160,3 +160,23 @@ The system SHALL notify all active users after a successful rollback without dis
 #### Scenario: An author's published work was affected
 - **WHEN** the author opens the impact details
 - **THEN** show the effects on their own contributions subject to current privacy restrictions
+
+### Requirement: Rollback withdrawal and cancellation
+The system SHALL reserve voluntary withdrawal for the initiator and retain corrections for 30 days after withdrawal or automatic cancellation following administrator changes.
+
+#### Scenario: Another administrator opposes a request
+- **WHEN** an administrator other than the initiator wants to close the active request manually
+- **THEN** require rejection with a reason and disallow withdrawal by that administrator
+
+#### Scenario: Corrections reused after cancellation or withdrawal
+- **WHEN** retained corrections are reused within 30 days
+- **THEN** require a new request for the same revision with fresh checks and approvals
+- **AND** highlight corrections by former administrators for mandatory separate review by current administrators
+
+### Requirement: Audit retention during recovery
+The system SHALL exclude expired noncritical events under the effective policy before reopening and preserve critical events subject to permanent deletion rules.
+
+#### Scenario: A pending reduction would have elapsed during downtime
+- **WHEN** a backup contains a pending reduction from one year to 90 days and recovery finishes after the original deadline
+- **THEN** apply the one-year policy before reopening, retaining six-month-old noncritical events and excluding those older than one year
+- **AND** notify all administrators again and restart seven full days for cancellation after recovery

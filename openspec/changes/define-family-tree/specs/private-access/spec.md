@@ -49,3 +49,22 @@ The application SHALL enforce author-only access to unsubmitted content througho
 #### Scenario: Author replaces a surviving account
 - **WHEN** a new account is linked to the same person
 - **THEN** draft access requires separate identity verification and an audited transfer with fresh administrator MFA without exposing content to the administrator
+
+### Requirement: Administrative history
+The system SHALL grant new administrators access to retained administrative history subject to current privacy, retention and permanent deletion rules.
+
+#### Scenario: Review before handover
+- **WHEN** a newly appointed administrator inspects events predating their appointment
+- **THEN** include retained decisions, reasons and rollback corrections without exposing private drafts
+
+### Requirement: Audit retention changes
+The system SHALL retain critical events indefinitely subject to permanent deletions and default to one configurable year for noncritical events.
+
+#### Scenario: Shortening noncritical retention
+- **WHEN** an administrator proposes reducing the retention period
+- **THEN** preview the affected count, require fresh MFA and explicit confirmation, notify all administrators and defer the reduction for seven days
+- **AND** retain policy changes as critical events alongside authority changes, privacy changes, permanent deletions, restores and rollbacks
+
+#### Scenario: Another administrator cancels
+- **WHEN** any active administrator cancels during the seven-day window
+- **THEN** require a reason, keep the previous policy, audit the cancellation and notify the other administrators
