@@ -64,3 +64,39 @@ The application SHALL support manual checks, opt-in background checks and offlin
 - **WHEN** the list identifies a vulnerability affecting the installed version
 - **THEN** notify all administrators in the application and by email when configured
 - **AND** keep a nonblocking administrator warning visible until resolution with severity, affected version, recommended action and available fix
+
+### Requirement: Advisory release verification
+The application SHALL order releases by signed increasing number within a generation and use the verification date for freshness.
+
+#### Scenario: Signature verification fails
+- **WHEN** a list fails signature verification
+- **THEN** reject it, retain the previous verified list, immediately notify administrators and audit the incident
+- **AND** keep the warning until successful verification and shorten the retry interval when automatic checks are enabled
+
+#### Scenario: Signed release is stale or conflicting
+- **WHEN** a signed list has a lower number or different content under the same number in the current generation
+- **THEN** reject it, retain the verified list, notify administrators, audit the incident and continue checking subsequent releases
+
+### Requirement: Advisory signing key transitions
+The application SHALL support planned rotation and require approval by two of three independent offline recovery keys for emergency revocation, emergency replacement and recovery key membership changes.
+
+#### Scenario: Planned rotation on a disconnected installation
+- **WHEN** an administrator imports an advance rotation notice verified with the current key
+- **THEN** automatically accept the replacement and support both signing keys during the transition as for online delivery
+
+#### Scenario: One recovery key is lost
+- **WHEN** the two remaining recovery keys approve replacing the lost key
+- **THEN** accept the new recovery set and reject changes authorized by only one key
+
+#### Scenario: Confirmed compromise after a falsely inflated release number
+- **WHEN** two recovery keys authorize emergency revocation and replacement
+- **THEN** mark cached information and retained warnings untrusted, notify administrators and request a trusted list without blocking application use
+- **AND** accept independently numbered releases in the new generation and reject every previous generation
+
+### Requirement: Local recovery after quorum loss
+The project SHALL support replacement trust sets through an application update or a manual change scoped to one instance.
+
+#### Scenario: An administrator recovers a disconnected instance
+- **WHEN** the project has lost quorum and an administrator chooses manual replacement
+- **THEN** require independent origin verification, fresh MFA and explicit risk confirmation before changing local trust
+- **AND** audit the replacement and notify all instance administrators

@@ -11,7 +11,7 @@ A private, portable family tree for ordinary families. A relative should be able
 - [MVP scope and readiness](docs/mvp.md) summarizes discovery through Q300.
 - [Limits and later work](docs/limits.md) distinguishes exclusions from deferred capabilities.
 - [Recovery](docs/recovery.md), [exchange](docs/exchange.md) and [agent access](docs/agents.md) cover operational decisions through Q380.
-- [Project governance](docs/governance.md) covers licensing, contribution policy, private reporting and security advisories (Q381–400).
+- [Project governance](docs/governance.md) covers licensing, contribution policy, private reporting and security advisories (Q381–410).
 
 - [Project philosophy](docs/philosophy.md) explains how we choose features and defaults.
 - [Project plan](docs/project-plan.md) tracks the eleven stages through v1.0.

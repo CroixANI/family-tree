@@ -29,3 +29,15 @@ For disconnected installations, provide a downloadable signed advisory file and 
 Q397–399. Automatically recheck the source and republish the signed list weekly even if unchanged. Also trigger publication whenever any advisory is published, changed or withdrawn, regardless of severity. If the source cannot be checked, keep the previous signed file and its original date, retry automatically and notify the maintainer.
 
 Q400. When the installed version is affected, notify all administrators in the application and by email if configured. Keep email free of private details. Show administrators a persistent warning until the vulnerability is resolved, including severity, affected version, recommendations and any available fix. Keep the application operational.
+
+## Advisory verification and recovery (Q401–410)
+
+Q401–404. Sign a strictly increasing release number with each list. Use the number for ordering within a generation and the verification date for freshness. Reject invalid signatures, older releases and different content under the same release number. Keep the last verified list, notify administrators and audit each incident. On signature failure warn immediately, keep the warning until verification succeeds and retry sooner when automatic checks are enabled. A conflict does not block later valid releases.
+
+Q405. Announce planned rotation in advance with a notice signed by the current key. Accept both keys during the transition and automatically trust the verified replacement. Support the same transition through offline file import.
+
+Q406–409. Ship the public parts of three independent recovery keys and keep the private keys offline in separate secure locations. Q409 supersedes the single recovery key in Q406 and Q408. Require approval from two of three for emergency revocation, emergency signing key replacement and changes to the recovery key set. An authorized emergency replacement starts a new generation with independent numbering. Reject earlier generations regardless of release number.
+
+After confirmed compromise, mark cached advisories and existing warnings as untrusted. Keep warnings visible, notify administrators and request a replacement list through the configured update method. Keep the application operational.
+
+Q410. If the project loses the recovery quorum, distribute replacement public keys with a new application release. Also allow an instance administrator to replace that instance's trusted public keys manually after independent origin verification, fresh MFA and explicit risk confirmation. Audit the change and notify all instance administrators. This local action grants no authority over other installations.

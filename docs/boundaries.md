@@ -1,6 +1,6 @@
 # Decision boundaries and continuation guide
 
-Decisions through Q400 define the [mission](philosophy.md), [MVP](mvp.md) and [deliberate limits](limits.md). Later decisions take precedence. Architecture and visual design remain open.
+Decisions through Q410 define the [mission](philosophy.md), [MVP](mvp.md) and [deliberate limits](limits.md). Later decisions take precedence. Architecture and visual design remain open.
 
 ## What changed and why
 
@@ -16,6 +16,7 @@ Decisions through Q400 define the [mission](philosophy.md), [MVP](mvp.md) and [d
 | Q104, Q118 | No self-registration. Deployment owner claims the first account securely. Administrator MFA is mandatory. |
 | Q123, Q132, Q134 | Target 5–10 minutes with prerequisites ready. Separate software deployment from content publication. No canary traffic split. |
 | Q381–382 | Q384 replaces source-sharing and documentation share-alike requirements with MIT for project-owned materials. Q383 still applies to third-party demo assets. |
+| Q406, Q408 | Q409 replaces single-key emergency authority with approval by two of three independent recovery keys. Q410 provides a local fallback after loss of quorum. |
 
 ## Intentional limits
 
@@ -28,9 +29,9 @@ Decisions through Q400 define the [mission](philosophy.md), [MVP](mvp.md) and [d
 
 ## Continue discovery here
 
-1. Continue with Q401. Decide how an instance handles a failed advisory file signature check.
+1. Continue with Q411. Clarify the target monthly budget for a typical independent cloud deployment before comparing providers.
 2. See [recovery](recovery.md) and [access](access.md) for Q301–380. Distinguish full recovery from intentional content rollback.
-3. Follow [project governance](governance.md) for Q381–400. Review demo rights and independent deployment costs.
+3. Follow [project governance](governance.md) for Q381–410. Review demo rights and independent deployment costs.
 4. Run small OpenSpec research changes for storage, identity and MFA, hosting, media, publication, portability and timed installation. Compare total cost, user steps, licenses, recovery and exit paths. Record decisions before choosing a stack.
 5. Complete a separate UX and visual design phase before UI implementation. Validate with the founder's private tree, then refine installation before a public 1.0 release.
 
