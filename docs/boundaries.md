@@ -1,6 +1,6 @@
 # Decision boundaries and continuation guide
 
-Decisions through Q410 define the [mission](philosophy.md), [MVP](mvp.md) and [deliberate limits](limits.md). Later decisions take precedence. Architecture and visual design remain open.
+Decisions through Q420 define the [mission](philosophy.md), [MVP](mvp.md) and [deliberate limits](limits.md). Later decisions take precedence. Architecture and visual design remain open.
 
 ## What changed and why
 
@@ -29,7 +29,7 @@ Decisions through Q410 define the [mission](philosophy.md), [MVP](mvp.md) and [d
 
 ## Continue discovery here
 
-1. Continue with Q411. Clarify the target monthly budget for a typical independent cloud deployment before comparing providers.
+1. Continue with Q421. Decide how missed performance targets affect release readiness. See [evaluation criteria](evaluation.md) for Q411–420.
 2. See [recovery](recovery.md) and [access](access.md) for Q301–380. Distinguish full recovery from intentional content rollback.
 3. Follow [project governance](governance.md) for Q381–410. Review demo rights and independent deployment costs.
 4. Run small OpenSpec research changes for storage, identity and MFA, hosting, media, publication, portability and timed installation. Compare total cost, user steps, licenses, recovery and exit paths. Record decisions before choosing a stack.
