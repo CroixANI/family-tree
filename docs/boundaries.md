@@ -1,6 +1,6 @@
 # Decision boundaries and continuation guide
 
-Decisions through Q440 define the [mission](philosophy.md), [MVP](mvp.md) and [deliberate limits](limits.md). Later decisions take precedence. Architecture and visual design remain open.
+Decisions through Q448 define the [mission](philosophy.md), [MVP](mvp.md) and [deliberate limits](limits.md). Later decisions take precedence. Architecture and visual design remain open.
 
 ## What changed and why
 
@@ -17,6 +17,7 @@ Decisions through Q440 define the [mission](philosophy.md), [MVP](mvp.md) and [d
 | Q123, Q132, Q134 | Target 5–10 minutes with prerequisites ready. Separate software deployment from content publication. No canary traffic split. |
 | Q381–382 | Q384 replaces source-sharing and documentation share-alike requirements with MIT for project-owned materials. Q383 still applies to third-party demo assets. |
 | Q406, Q408 | Q409 replaces single-key emergency authority with approval by two of three independent recovery keys. Q410 provides a local fallback after loss of quorum. |
+| Q442 | Q448 replaces daily CI monitoring with hourly checks to detect late and queued runs promptly. |
 
 ## Intentional limits
 
@@ -29,10 +30,10 @@ Decisions through Q440 define the [mission](philosophy.md), [MVP](mvp.md) and [d
 
 ## Continue discovery here
 
-1. Continue with Q441. Decide when to close an infrastructure issue after CI recovers. See [evaluation criteria](evaluation.md) for Q411–440.
+1. Stop general grilling at Q448. Start with the [personal version](personal-version.md), including the deferred questions. Reserve Q449 for the next agreed decision.
 2. See [recovery](recovery.md) and [access](access.md) for Q301–380. Distinguish full recovery from intentional content rollback.
 3. Follow [project governance](governance.md) for Q381–410. Review demo rights and independent deployment costs.
-4. Run small OpenSpec research changes for storage, identity and MFA, hosting, media, publication, portability and timed installation. Compare total cost, user steps, licenses, recovery and exit paths. Record decisions before choosing a stack.
+4. Compare architecture and stack options on paper first. Plan targeted OpenSpec changes. Defer executable experiments until the pre-code review is complete.
 5. Complete a separate UX and visual design phase before UI implementation. Validate with the founder's private tree, then refine installation before a public 1.0 release.
 
 The prior list-view demo is a reference for interactions and a possible Royal Family fixture. Its Eleventy build embeds tree data in HTML and emits image files. Do not publish private records through that pipeline.

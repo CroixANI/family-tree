@@ -115,3 +115,27 @@ CI SHALL use synthetic data and exclude secrets, tokens and sensitive informatio
 - **WHEN** a nightly or release run succeeds
 - **THEN** record test count, duration, retries, browser version and commit ID
 - **AND** include the full successful HTML report in release materials only for release runs
+
+### Requirement: E2E schedule monitoring
+A separate GitHub Actions check SHALL run hourly against the expected nightly schedule including inactivity and open issue rules.
+
+#### Scenario: Missed nightly slot
+- **WHEN** three hours have passed since a required run was scheduled without a queued or started run
+- **THEN** file an issue, recheck for duplicates and trigger at most one replacement nightly run for that slot
+- **AND** apply ordinary infrastructure retries if the replacement encounters an infrastructure failure
+
+#### Scenario: Long queue
+- **WHEN** a run has waited six hours in the queue
+- **THEN** file an infrastructure issue and notify the owner without cancelling or duplicating the run
+
+#### Scenario: Infrastructure recovers
+- **WHEN** two successive runs succeed without infrastructure failure
+- **THEN** close the infrastructure issue automatically
+- **AND** an open infrastructure issue alone does not prevent shipping after a successful release run
+
+### Requirement: Bounded E2E execution
+CI SHALL centrally configure individual timeouts of 30 seconds for ordinary operations, two minutes for complex journeys and five minutes for recovery, migration and bulk operations.
+
+#### Scenario: Total execution limit reached
+- **WHEN** execution reaches the configured run limit, initially 30 minutes
+- **THEN** terminate the run, preserve available diagnostics and classify the cause under the regression, instability and infrastructure rules

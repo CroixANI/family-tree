@@ -4,7 +4,7 @@
 
 A private, portable family tree for ordinary families. A relative should be able to add a photograph from a phone, find a grave from a saved guide, or trace a connection to a grandparent. The family should still be able to read and recover its records decades later, even if this project disappears.
 
-**Stage: product discovery.** This repository contains decisions and a proposed specification. There is no deployable application yet. Never put real family data in this public project.
+**Stage: [planning the first personal version](docs/personal-version.md).** This repository contains decisions and a proposed specification. There is no deployable application yet. Never put real family data in this public project.
 
 ## Read the decisions
 
@@ -12,7 +12,7 @@ A private, portable family tree for ordinary families. A relative should be able
 - [Limits and later work](docs/limits.md) distinguishes exclusions from deferred capabilities.
 - [Recovery](docs/recovery.md), [exchange](docs/exchange.md) and [agent access](docs/agents.md) cover operational decisions through Q380.
 - [Project governance](docs/governance.md) covers licensing, contribution policy, private reporting and security advisories (Q381–410).
-- [Deployment evaluation](docs/evaluation.md) defines cloud costs, performance targets browser checks and E2E reporting (Q411–440).
+- [Deployment evaluation](docs/evaluation.md) defines cloud costs, performance targets, browser checks and E2E reporting (Q411–448).
 
 - [Project philosophy](docs/philosophy.md) explains how we choose features and defaults.
 - [Project plan](docs/project-plan.md) tracks the eleven stages through v1.0.

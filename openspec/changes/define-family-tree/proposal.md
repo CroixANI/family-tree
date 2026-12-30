@@ -4,9 +4,9 @@ Families need to preserve relationships, biographies, photographs and directions
 
 ## What Changes
 
-- Establish proposed product behavior from discovery through Q440.
+- Establish proposed product behavior from discovery through Q448.
 - Define family records, private access, reviewed publication and portable installations.
-- Apply the [MVP scope](../../../docs/mvp.md) and leave providers open. Use the [decision boundaries](../../../docs/boundaries.md) to continue discovery before implementation.
+- Apply the [MVP scope](../../../docs/mvp.md) and leave providers open. Start with the [personal milestone](../../../docs/personal-version.md) before implementation.
 
 ## Capabilities
 
@@ -16,6 +16,8 @@ Families need to preserve relationships, biographies, photographs and directions
 - `private-access`: Claim, invite, authorize and revoke family access.
 - `content-publication`: Review related edits and publish recoverable revisions.
 - `instance-portability`: Install, export and recover an independent instance.
+- `project-governance`: Define participation, licensing and security advisories.
+- `deployment-evaluation`: Specify cost, performance and verification criteria.
 
 ### Modified Capabilities
 

@@ -56,3 +56,13 @@ Q437 refines Q430. Run the nightly suite when main changes. If unchanged, run it
 Q438–439. For failed tests collect logs, screenshots, an HTML report, browser traces, console errors and failed request details. Use synthetic data only and exclude secrets, tokens and sensitive information. Retain diagnostics for 7 days for failures resolved on retry, 30 days for confirmed errors and 90 days for failed release runs. Preserve the error summary and history in the issue beyond artifact expiry.
 
 Q440. For successful runs record the test count, duration, retries, browser version and commit ID. Keep this summary for successful nightly runs and include the full HTML report in successful release materials. Retry diagnostics retain their own expiry even when the run succeeds.
+
+## CI monitoring and timeouts (Q441–448)
+
+Q442 and Q448. Run a separate lightweight GitHub Actions monitor hourly, superseding the daily interval. Check expected runs against Q437. A GitHub Actions outage can also disable this monitor.
+
+Q443–444. After three hours, if an expected nightly run has neither started nor entered the queue, file an issue. Recheck for an existing run before triggering one replacement for the missed slot. This counts as a nightly run under Q430. Apply Q436 to infrastructure failures during recovery.
+
+Q447. After six hours in the queue, file an infrastructure issue and notify the owner. Leave the run queued. Q441 closes infrastructure issues automatically after two consecutive successful runs without infrastructure failures. An open infrastructure issue alone does not block a release with a successful required release run.
+
+Q445–446. Default the configurable execution limit to 30 minutes per E2E run. On timeout stop the run, preserve available diagnostics and classify the cause under Q431–436. Centralize individual timeouts at 30 seconds for ordinary operations, two minutes for complex user journeys and five minutes for recovery, migrations and bulk work.
