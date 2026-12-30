@@ -68,3 +68,7 @@ The system SHALL retain critical events indefinitely subject to permanent deleti
 #### Scenario: Another administrator cancels
 - **WHEN** any active administrator cancels during the seven-day window
 - **THEN** require a reason, keep the previous policy, audit the cancellation and notify the other administrators
+
+#### Scenario: Initiator loses administrator privileges
+- **WHEN** the administrator who requested a retention reduction loses that role before it takes effect
+- **THEN** automatically cancel the reduction, audit the reason and notify all current administrators

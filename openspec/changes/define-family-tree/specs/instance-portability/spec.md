@@ -180,3 +180,36 @@ The system SHALL exclude expired noncritical events under the effective policy b
 - **WHEN** a backup contains a pending reduction from one year to 90 days and recovery finishes after the original deadline
 - **THEN** apply the one-year policy before reopening, retaining six-month-old noncritical events and excluding those older than one year
 - **AND** notify all administrators again and restart seven full days for cancellation after recovery
+
+### Requirement: Backup incident lifecycle
+The system SHALL track each continuous backup outage per destination as one incident and retain its summary indefinitely while applying noncritical retention to individual attempts.
+
+#### Scenario: The cause changes during an outage
+- **WHEN** a network failure becomes an authorization failure without successful backup in between
+- **THEN** keep one incident with start, duration, cause timeline, attempt count, impact and resolution
+
+#### Scenario: Current protection resumes
+- **WHEN** the first current backup succeeds and passes integrity checks
+- **THEN** close the incident automatically and warn administrators separately about irrecoverable gaps
+
+#### Scenario: No data changed during the outage
+- **WHEN** an unscheduled check confirms availability, write and read access and an intact latest copy matching current data
+- **THEN** close the incident without creating a duplicate
+
+#### Scenario: Destination formally declared lost
+- **WHEN** an administrator completes the loss procedure
+- **THEN** close the incident as “Destination lost”, stop automatic contact and retain its history, loss reason, irrecoverable gaps and possible surviving copies
+- **AND** keep warning about limited protection if no independent destination remains
+
+### Requirement: Historical backup transfers
+The system SHALL protect current data first and automatically transfer available missing recovery points subject to retention, capacity and permanent deletions.
+
+#### Scenario: Historical transfers fail after current protection resumes
+- **WHEN** the destination lacks space for some historical points but current backups pass at all required destinations
+- **THEN** track incomplete transfers separately, notify administrators and retry automatically without reopening the incident or blocking publication
+
+#### Scenario: Local capacity runs low during an outage
+- **WHEN** local points awaiting transfer are still needed under external retention
+- **THEN** temporarily protect them and warn administrators as capacity runs low
+- **AND** if current backups need space, automatically reduce historical detail across periods, warn administrators and record irrecoverable gaps
+- **AND** preserve the last verified copy, active rollback points and required dependencies even if the new backup must fail

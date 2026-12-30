@@ -88,3 +88,15 @@ Only the initiator may withdraw an active request. Other administrators can reje
 ## Restoring the audit log (Q359–360)
 
 Before reopening, apply the [effective retention policy](access.md) to the original event dates. Exclude expired noncritical entries and preserve critical events subject to permanent deletion rules. If a reduction was still pending in the backup, use the previous policy for this cleanup. Restart the full seven-day cancellation window after recovery and notify all administrators again, even if the original deadline passed during downtime.
+
+## Backup incidents and missing recovery points (Q362–370)
+
+Q362–363. Treat an uninterrupted failure to back up to one destination as one incident even when the cause changes. Retain the summary indefinitely, including start, duration, cause timeline, attempt count, impact and resolution. Apply noncritical audit retention to individual attempts.
+
+Q364, Q369. Close the incident automatically on the first successful, verified current backup. When nothing changed, check destination availability, write and read access, and the integrity and currency of the latest copy outside the normal schedule. If all checks pass and the copy matches current data, close without duplicating it. Warn administrators separately about irrecoverable gaps.
+
+Q365–366. Once current data is protected, automatically copy available missing points according to destination retention, free space and the current purge register. Track incomplete transfers separately, notify administrators and retry automatically. Keep the incident closed and allow publication while current backups pass at all required destinations.
+
+Q367–368. Temporarily protect local points awaiting transfer while external retention still calls for them. Warn administrators as capacity runs low. If current backups need the space, automatically thin the pending history across time periods, warn administrators and record irrecoverable gaps. Preserve dependencies, the last verified copy and active rollback protections. Report failure if safe rotation cannot make room.
+
+Q370. After a formal loss declaration under Q305, close the incident as “Destination lost” and stop automatic contact. Retain the failure history, reason for declaring loss, irrecoverable gaps and possible surviving copies. Keep warning about limited protection if no independent destination remains.

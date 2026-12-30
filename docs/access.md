@@ -103,3 +103,5 @@ New administrators can inspect all retained administrative history, including ea
 Keep critical events indefinitely, including authority and privacy changes, permanent deletions, restores, rollbacks and retention policy changes. Permanent deletion rules take precedence. Keep noncritical events such as successful scheduled backups, invitations and routine integrity checks for one year by default. Administrators may configure this period.
 
 Before shortening retention, preview the number of affected entries, require fresh administrator MFA and explicit confirmation, then notify all administrators. Keep the existing policy in force for seven days before applying the reduction. During this window any active administrator may cancel with a mandatory reason. Audit the cancellation and notify the other administrators. See [recovery](recovery.md) for restored logs and pending reductions.
+
+Q361. If the initiator loses administrator privileges while a reduction is pending, automatically cancel it, audit the reason and notify all current administrators. A new reduction requires a new request.
