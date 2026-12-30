@@ -28,3 +28,39 @@ The public repository SHALL limit issue and pull request creation to trusted col
 #### Scenario: Trusted contribution
 - **WHEN** a collaborator submits original work
 - **THEN** CONTRIBUTING.md specifies MIT by default without a mandatory DCO sign-off or CLA
+
+### Requirement: Security disclosure
+The project SHALL avoid publishing response or remediation deadlines and disclose released security fixes through release notes and GitHub Security Advisories.
+
+#### Scenario: A fix ships
+- **WHEN** a security fix is released
+- **THEN** mention it in the release notes and publish an advisory with impact, affected versions, recommended update and available mitigations
+
+### Requirement: Signed advisory publication
+The project SHALL automatically verify the source and publish a signed list weekly and on every advisory publication, change or withdrawal regardless of severity.
+
+#### Scenario: Weekly check finds no changes
+- **WHEN** the source is successfully checked and the list is unchanged
+- **THEN** publish a newly signed list with the new verification date
+
+#### Scenario: Source unavailable
+- **WHEN** a scheduled or event-triggered source check fails
+- **THEN** preserve the previous signed file and date, retry automatically and notify the maintainer
+
+### Requirement: Optional advisory checks
+The application SHALL support manual checks, opt-in background checks and offline signed file import with local version matching.
+
+#### Scenario: Administrator enables checks during setup
+- **WHEN** setup explains the benefits and external requests and an administrator enables the initially disabled feature
+- **THEN** check daily by default even without visits and allow administrators to change the interval
+- **AND** send no family data, instance identifier or installed version when fetching the common list
+
+#### Scenario: Disconnected installation
+- **WHEN** an administrator imports the downloadable list through the UI or CLI
+- **THEN** verify its signature before import and compare the installed version locally
+- **AND** always show the verification date and warn without blocking after a configurable threshold of 30 days by default
+
+#### Scenario: Installed version is affected
+- **WHEN** the list identifies a vulnerability affecting the installed version
+- **THEN** notify all administrators in the application and by email when configured
+- **AND** keep a nonblocking administrator warning visible until resolution with severity, affected version, recommended action and available fix

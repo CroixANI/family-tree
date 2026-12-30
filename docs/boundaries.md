@@ -1,6 +1,6 @@
 # Decision boundaries and continuation guide
 
-Decisions through Q390 define the [mission](philosophy.md), [MVP](mvp.md) and [deliberate limits](limits.md). Later decisions take precedence. Architecture and visual design remain open.
+Decisions through Q400 define the [mission](philosophy.md), [MVP](mvp.md) and [deliberate limits](limits.md). Later decisions take precedence. Architecture and visual design remain open.
 
 ## What changed and why
 
@@ -28,9 +28,9 @@ Decisions through Q390 define the [mission](philosophy.md), [MVP](mvp.md) and [d
 
 ## Continue discovery here
 
-1. Continue with Q391. Decide whether to publish a target for acknowledging private vulnerability reports.
+1. Continue with Q401. Decide how an instance handles a failed advisory file signature check.
 2. See [recovery](recovery.md) and [access](access.md) for Q301–380. Distinguish full recovery from intentional content rollback.
-3. Follow [project governance](governance.md) for Q381–390. Review demo rights and independent deployment costs.
+3. Follow [project governance](governance.md) for Q381–400. Review demo rights and independent deployment costs.
 4. Run small OpenSpec research changes for storage, identity and MFA, hosting, media, publication, portability and timed installation. Compare total cost, user steps, licenses, recovery and exit paths. Record decisions before choosing a stack.
 5. Complete a separate UX and visual design phase before UI implementation. Validate with the founder's private tree, then refine installation before a public 1.0 release.
 
