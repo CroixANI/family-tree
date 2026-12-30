@@ -30,3 +30,15 @@ Measure each scenario separately in reproducible tests with synthetic trees. Use
 | Q419. In-app navigation | ≤ 300 ms | Move between list, graph and person cards, including back navigation. |
 
 The initial screen is usable when the user can browse, search and open cards. Photos and secondary elements may load progressively. Give immediate visual feedback for longer server operations.
+
+## Release review and performance tests (Q421–427)
+
+Q421–423. Keep measurement history and automatically compare each P95 with stable releases. Flag a significant regression when the increase exceeds both the relevant absolute floor and either 20% since the previous stable release or 30% cumulatively over five stable releases. The floors are 1 second for cold starts, 200 ms for initial opening and 50 ms for navigation. Independently flag any missed P95 target. Either finding requires a warning, cause analysis, documentation of the deviation and explicit project owner approval before release.
+
+Q424–427. Run lightweight performance checks on each pull request. Run full measurements under controlled conditions weekly on main and before each stable release. Use emulation for automated measurements. Reuse one reproducible synthetic tree of 500 people with varied record completeness, multiple generations, remarriages, complex links, photos, biographies, burials and privacy restrictions. Also test on a real midrange smartphone before each stable release.
+
+## Browser support and end-to-end testing (Q428–430)
+
+Support the two latest major versions of Chrome, Edge, Firefox and Safari, including Android Chrome and iOS Safari. Aim to preserve basic browsing and person cards in older browsers. Detect actual capabilities, disable incompatible features and offer alternatives such as the list when the graph is unavailable. If mandatory security protections cannot be enforced, deny access to family data and explain why.
+
+Q430 limits automated browser compatibility testing to Chromium. Run the E2E suite only in nightly and release runs. Pull requests and weekly performance checks do not trigger E2E. Check the other supported browsers manually before stable releases.

@@ -36,3 +36,45 @@ The evaluation SHALL measure P95 separately for each operation in reproducible s
 #### Scenario: Navigate an open tree
 - **WHEN** a user switches views, opens cards or navigates back
 - **THEN** transition P95 is at most 300 milliseconds with immediate feedback for longer server operations
+
+### Requirement: Performance regression review
+The project SHALL retain P95 history and automatically evaluate absolute targets and significant regressions independently.
+
+#### Scenario: Regression within the target
+- **WHEN** P95 increases by more than 20% since the previous stable release or more than 30% cumulatively over five stable releases
+- **AND** the corresponding increase exceeds 1 second for cold start, 200 ms for initial opening or 50 ms for navigation
+- **THEN** flag a significant regression even if the absolute target is met
+
+#### Scenario: Release decision
+- **WHEN** a target is missed or a significant regression is flagged
+- **THEN** warn, analyze the cause, document the deviation and require explicit project owner approval before release
+
+### Requirement: Reproducible performance evaluation
+Automated measurements SHALL use emulation and one repeatable, realistically populated synthetic tree of 500 people with complex relationships, varied records, media, burials and privacy rules.
+
+#### Scenario: Performance schedule
+- **WHEN** evaluating a pull request
+- **THEN** run lightweight performance checks
+- **AND** reserve full controlled measurements for weekly main checks and stable release preparation
+
+### Requirement: Browser compatibility
+The application SHALL support the two latest major releases of Chrome, Edge, Firefox and Safari including Chrome on Android and Safari on iOS.
+
+#### Scenario: Older browser lacks graph support
+- **WHEN** security requirements can be met but interactive graph capabilities are missing
+- **THEN** disable the graph and offer the list and compatible person views
+
+#### Scenario: Required security capability is unavailable
+- **WHEN** a browser cannot enforce required protections
+- **THEN** deny access to family data and explain the limitation
+
+### Requirement: E2E schedule
+Automated browser E2E tests SHALL run only in Chromium during nightly and release runs.
+
+#### Scenario: Ordinary CI checks
+- **WHEN** a pull request or weekly performance schedule triggers checks
+- **THEN** skip the E2E suite
+
+#### Scenario: Stable release preparation
+- **WHEN** preparing a stable release
+- **THEN** run Chromium E2E, check other supported browsers manually and test on a real midrange smartphone
