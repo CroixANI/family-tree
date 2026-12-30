@@ -38,3 +38,14 @@ The application SHALL restrict unsubmitted draft content to its author.
 #### Scenario: An editor becomes a reader
 - **WHEN** the former editor opens their drafts
 - **THEN** they can read permitted material and delete drafts but cannot edit or submit them
+
+### Requirement: Draft access after recovery
+The application SHALL enforce author-only access to unsubmitted content throughout backup inspection, extraction and restoration.
+
+#### Scenario: Administrator inspects a backup
+- **WHEN** an administrator inspects or extracts another author's draft through the application
+- **THEN** the content remains hidden and users are warned that decrypted copies are readable outside the application
+
+#### Scenario: Author replaces a surviving account
+- **WHEN** a new account is linked to the same person
+- **THEN** draft access requires separate identity verification and an audited transfer with fresh administrator MFA without exposing content to the administrator

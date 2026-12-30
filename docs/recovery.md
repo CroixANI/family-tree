@@ -20,10 +20,35 @@ Administrators are peers. Protect the last administrator from removal or demotio
 
 If every administrator loses access, support audited CLI recovery with proof of infrastructure control, mandatory MFA and administrator notification. Test total host loss separately. A successor with the kit and backup can use the setup wizard, guided CLI and documentation to rebuild on a clean installation, establish new credentials, review access, configure backups and reopen the tree.
 
-## Restoration (Q158–160, Q168–171)
+## Full restoration (Q158–160, Q168–171)
 
 Verify each copy automatically. Offer a manual trial restore isolated from live data and show the last result and date. Before replacing live data show affected records, photos and accounts and require a verified safety copy. A clean target needs no safety copy.
 
 Restore portable policies, limits, presentation and notification preferences. Reconfigure external connections, credentials and MFA. Invalidate sessions and invitations. Preserve authorship, accounts, roles and links subject to administrator review before reopening. Require new sign-in.
 
-Apply the current purge register before reopening or showing old records. If unavailable, restore privately pending explicit administrator review. Warn and require confirmation before inspecting such a copy. Require fresh MFA and audit read-only inspection and manual extraction. Defer automatic selective restore. Research how to establish register freshness after total loss and reconcile permanent purge with inaccessible backups.
+Apply the current purge register before reopening or showing old records. If unavailable, restore privately pending explicit administrator review. Warn and require confirmation before inspecting such a copy. Require fresh MFA and audit read-only inspection and manual extraction. Defer automatic selective restore.
+
+## Permanent deletion across backups (Q303–311)
+
+- Q303–304. Maintain a separate current purge register at every configured backup destination. Hide affected data immediately and update each register on every purge independently of backup schedules. Retry failures automatically. Keep deletion pending until every configured destination confirms the update.
+- Q305. Ordinary configuration changes cannot waive a pending confirmation. To declare a destination lost, require fresh administrator MFA, explicit risk acceptance and an audit entry. Retain its details and warn that inaccessible copies may still contain deleted material. Continue pending purges with the remaining destinations.
+- Q306–307. Number register versions sequentially, check integrity and lineage and use the latest confirmed version. Gaps, conflicts or uncertain freshness require administrator review before reopening. A valid sequence alone cannot prove that a later request survived. After total server loss always require explicit confirmation that an administrator checked for possible unfinished deletions, even with a valid register.
+- Q308. After full restoration keep every restored account disabled until an administrator confirms it individually, including readers. Use recovery credentials for initial review.
+- Q309–311. Register final account deletion with its drafts, preserving genealogy, historical attribution and submitted proposals. Also register individual draft deletions and automatic expiry after advance warning. Include attachments exclusive to deleted drafts. Apply these entries before exposing restored data. Never recreate deleted accounts or drafts from older copies.
+
+## Interrupted publication (Q312–313)
+
+Assign each publication a unique ID. After interruption check the actual published revision. If already switched, finish recording status without republishing or duplicating notifications. Pause and alert an administrator if the outcome is unclear.
+
+After full restoration serve the last published revision once access reopens. Keep approved but unpublished candidates queued. Automatically resume after recovery and renewed checks of permissions, approval validity and required backups.
+
+## Intentional content rollback (Q314–320)
+
+This restores family content while retaining current access and work. Apply the purge register and require a verified safety copy before replacement.
+
+- Q314 overrides Q313 for intentional rollback. Pause all pending publications until an administrator explicitly resumes or rejects them, individually or in bulk.
+- Q315. Keep current privacy choices. For restored people absent from the current tree enforce the strictest available restrictions pending review.
+- Q316 limits Q308 to full recovery. Preserve current accounts, roles, blocks and security settings. Suspend access when a linked card disappears pending administrator resolution.
+- Q317–318 extend the exception for the sole administrator to every active administrator. Remove missing links, keep administrative access, notify all administrators and audit the exception.
+- Q319. Preserve current personal drafts and warn authors of possible conflicts when source data changes. If a card disappears, allow the author to download or delete the draft subject to current access and privacy.
+- Q320. Preserve current proposals, comments and authorship, including submissions after the rollback point. Pause review, revalidate against restored data and surface conflicts. Administrators may resume review, return work for revision or reject it.

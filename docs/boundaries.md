@@ -1,6 +1,6 @@
 # Decision boundaries and continuation guide
 
-Decisions through Q300 define the [mission](philosophy.md), [MVP](mvp.md) and [deliberate limits](limits.md). Later decisions take precedence. Architecture and visual design remain open.
+Decisions through Q320 define the [mission](philosophy.md), [MVP](mvp.md) and [deliberate limits](limits.md). Later decisions take precedence. Architecture and visual design remain open.
 
 ## What changed and why
 
@@ -27,8 +27,8 @@ Decisions through Q300 define the [mission](philosophy.md), [MVP](mvp.md) and [d
 
 ## Continue discovery here
 
-1. Reconcile [recovery](recovery.md) with private drafts (Q149, Q169, Q293). Decide what administrators can inspect or extract from backups and how ownership survives account replacement.
-2. Check how a restored instance establishes register freshness, handles stale access and avoids duplicate publication after a failed switch.
+1. Continue with Q321. Decide how intentional rollback appears in published history and how to inspect changes after the selected point.
+2. See [recovery](recovery.md) and [access](access.md) for Q301–320. Distinguish full recovery from intentional content rollback.
 3. Review licensing, demo rights and independent deployment costs.
 4. Run small OpenSpec research changes for storage, identity and MFA, hosting, media, publication, portability and timed installation. Compare total cost, user steps, licenses, recovery and exit paths. Record decisions before choosing a stack.
 5. Complete a separate UX and visual design phase before UI implementation. Validate with the founder's private tree, then refine installation before a public 1.0 release.

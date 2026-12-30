@@ -35,3 +35,50 @@ The system SHALL apply the chosen export profile across all included files and r
 #### Scenario: Supported GEDCOM round trip
 - **WHEN** a supported fixture with photos is exported and reimported into an empty tree for each supported version
 - **THEN** representable facts and media associations survive and unsupported transformations appear in the report
+
+### Requirement: Durable purge decisions
+The system SHALL update a separate sequential purge register at every configured destination on each permanent deletion.
+
+#### Scenario: Destination unavailable
+- **WHEN** a register update fails
+- **THEN** hide the data immediately and retry automatically until all destinations confirm
+- **AND** exclude a lost destination only after fresh administrator MFA, explicit risk acceptance and an audited declaration retaining its details and warning about surviving copies
+
+#### Scenario: Recover after total loss
+- **WHEN** a successor compares register versions
+- **THEN** verify integrity and lineage, apply the latest confirmed version and require review of gaps, conflicts or uncertain freshness before reopening
+- **AND** always require administrator confirmation of a check for unfinished deletions and individual approval before enabling each restored account
+
+#### Scenario: Old copy contains deleted work
+- **WHEN** the register records account deletion, manual draft deletion or automatic expiry after warning
+- **THEN** exclude deleted accounts, affected drafts and exclusive attachments while preserving genealogy, attribution and submitted proposals
+
+### Requirement: Publication recovery
+The system SHALL reconcile unique publication IDs with the actual published revision after interruption.
+
+#### Scenario: Switch succeeded before status recording failed
+- **WHEN** recovery confirms the publication already took effect
+- **THEN** finish status recording without duplicate publication or notifications
+
+#### Scenario: Uncertain switch
+- **WHEN** the published revision cannot be determined
+- **THEN** pause publication and alert an administrator
+
+#### Scenario: Full restore includes an approved candidate
+- **WHEN** the candidate was never published
+- **THEN** reopen on the last published revision and automatically resume queued work after recovery and fresh permission, approval and backup checks
+
+### Requirement: Intentional content rollback
+The system SHALL preserve current access policy, privacy choices and unfinished work during intentional content rollback.
+
+#### Scenario: Cards disappear or return
+- **WHEN** rollback removes linked cards
+- **THEN** retain current accounts, roles, blocks and security settings but suspend affected non-administrators pending review
+- **AND** unlink affected active administrators without revoking access, notify all administrators and audit the exception
+- **AND** apply the strictest available restrictions to returning people without current records pending review
+
+#### Scenario: Work continued after the rollback point
+- **WHEN** an administrator rolls back published content
+- **THEN** preserve current drafts, warn authors of conflicts and allow permitted download or deletion even for missing cards
+- **AND** retain proposals, comments and attribution, pause review and surface conflicts after revalidation for administrator resumption, return or rejection
+- **AND** pause queued publications until explicit administrator resumption or rejection, including bulk decisions

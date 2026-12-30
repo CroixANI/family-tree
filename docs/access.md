@@ -79,3 +79,9 @@ Before submission only the author sees content through the application. Administ
 On self-deletion warn and offer Markdown download of accessible draft material. Remove drafts and exclusive attachments on deletion. Administrator-initiated deletion requires blocking and a cancellable 30-day wait. Email when configured, directing the user to contact an administrator. No special download link. Preserve people, relationships, attribution and submitted proposals. Suspended proposals require explicit resumption. Never return work to a deleted account.
 
 Never block or delete for inactivity. Administrators see last successful login, status, role and active session count without reading analytics.
+
+## Draft recovery (Q301–302)
+
+Q301 narrows Q169 without excluding drafts from backups (Q149). During application inspection and extraction, Q293 still applies. Other users, including administrators, cannot read unsubmitted content. After restoration only a verified author may regain access, subject to current restrictions. Explain that anyone holding a decrypted backup can technically read it outside the application.
+
+Q302 requires a separate audited administrator action to transfer draft access to a replacement account after verifying the author's identity and completing fresh administrator MFA. Linking the same person card alone is insufficient. The administrator cannot inspect the drafts during transfer. This applies to a surviving account's drafts. See [recovery](recovery.md) for permanent deletions and content rollback.
