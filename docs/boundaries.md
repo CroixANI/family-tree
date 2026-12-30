@@ -1,6 +1,6 @@
 # Decision boundaries and continuation guide
 
-Decisions through Q380 define the [mission](philosophy.md), [MVP](mvp.md) and [deliberate limits](limits.md). Later decisions take precedence. Architecture and visual design remain open.
+Decisions through Q390 define the [mission](philosophy.md), [MVP](mvp.md) and [deliberate limits](limits.md). Later decisions take precedence. Architecture and visual design remain open.
 
 ## What changed and why
 
@@ -15,6 +15,7 @@ Decisions through Q380 define the [mission](philosophy.md), [MVP](mvp.md) and [d
 | Q63–71 | No cause-of-death field. Store optimized photos by default. Keep approved GPS only for burial images. |
 | Q104, Q118 | No self-registration. Deployment owner claims the first account securely. Administrator MFA is mandatory. |
 | Q123, Q132, Q134 | Target 5–10 minutes with prerequisites ready. Separate software deployment from content publication. No canary traffic split. |
+| Q381–382 | Q384 replaces source-sharing and documentation share-alike requirements with MIT for project-owned materials. Q383 still applies to third-party demo assets. |
 
 ## Intentional limits
 
@@ -23,13 +24,13 @@ Decisions through Q380 define the [mission](philosophy.md), [MVP](mvp.md) and [d
 - No guarantee of erasing copies already taken by others. No end-to-end encryption requirement for the initial release. Trusted infrastructure operators may have technical access.
 - No surveillance of family reading habits. No required cloud AI, mandatory paid domain, Kubernetes deployment or broad provider matrix.
 - Defer disconnected groups (Q40), merging people or trees (Q41), shared photo tagging (Q72), guest access, nested branch stewardship (Q62), burial maps, advanced branding and automated purge administration. Keep duplicate detection and review.
-- Application licensing, demo photo rights and the cost of each cloud configuration still need review.
+- Verify rights for each demo asset and review the cost of each cloud configuration.
 
 ## Continue discovery here
 
-1. Continue with Q381. Clarify the desired sharing obligations for modified versions of the application before comparing licenses.
+1. Continue with Q391. Decide whether to publish a target for acknowledging private vulnerability reports.
 2. See [recovery](recovery.md) and [access](access.md) for Q301–380. Distinguish full recovery from intentional content rollback.
-3. Review licensing, demo rights and independent deployment costs.
+3. Follow [project governance](governance.md) for Q381–390. Review demo rights and independent deployment costs.
 4. Run small OpenSpec research changes for storage, identity and MFA, hosting, media, publication, portability and timed installation. Compare total cost, user steps, licenses, recovery and exit paths. Record decisions before choosing a stack.
 5. Complete a separate UX and visual design phase before UI implementation. Validate with the founder's private tree, then refine installation before a public 1.0 release.
 

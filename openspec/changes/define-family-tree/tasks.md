@@ -14,3 +14,5 @@
 - [ ] 3.1 Split approved scope into targeted OpenSpec changes and research experiments.
 - [ ] 3.2 Review architecture evidence and separate UX prototypes with the owner.
 - [ ] 3.3 Verify delivered behavior before representing any capability as implemented.
+
+- [ ] 3.4 Verify license and contribution files, GitHub access restrictions, private reporting and CI license checks against Q381–390.
