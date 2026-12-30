@@ -85,3 +85,13 @@ Never block or delete for inactivity. Administrators see last successful login, 
 Q301 narrows Q169 without excluding drafts from backups (Q149). During application inspection and extraction, Q293 still applies. Other users, including administrators, cannot read unsubmitted content. After restoration only a verified author may regain access, subject to current restrictions. Explain that anyone holding a decrypted backup can technically read it outside the application.
 
 Q302 requires a separate audited administrator action to transfer draft access to a replacement account after verifying the author's identity and completing fresh administrator MFA. Linking the same person card alone is insufficient. The administrator cannot inspect the drafts during transfer. This applies to a surviving account's drafts. See [recovery](recovery.md) for permanent deletions and content rollback.
+
+## Proposing work again after rollback (Q344–350)
+
+Q344–345. Let an author choose cards, fields, photos and relationships from their rolled-back contributions to create an editable personal draft. Identify required dependencies and ask before including them. Check current permissions, privacy, conflicts and permanent deletions. Use ordinary review before publication.
+
+Q346–347. Only include another author's work as an accessible, necessary dependency. Keep original credit and record the person proposing it again separately. If a likely match has a different ID, let the author compare permitted data and explicitly confirm attaching materials to the existing person. Highlight the reassignment separately for administrator review. This does not merge cards.
+
+Q348–349. At submission, link proposals restoring the same historical card and alert the submitting author. Under current privacy rules show only the other author's name, proposal status and shared dependencies. Keep unpublished values, photos, comments and unrelated changes private. Once one proposal publishes, remove identical restored items from the other's pending changes, retain credit and remaining work, and route differences through ordinary conflict handling.
+
+Q350. Keep a linked proposal under review when its counterpart is rejected. Recheck shared dependencies and flag the rejection to the administrator. Require separate review of any shared dependency implicated by the rejection.

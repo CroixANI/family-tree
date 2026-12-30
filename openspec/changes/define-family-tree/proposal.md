@@ -4,7 +4,7 @@ Families need to preserve relationships, biographies, photographs and directions
 
 ## What Changes
 
-- Establish proposed product behavior from discovery through Q340.
+- Establish proposed product behavior from discovery through Q350.
 - Define family records, private access, reviewed publication and portable installations.
 - Apply the [MVP scope](../../../docs/mvp.md) and leave providers open. Use the [decision boundaries](../../../docs/boundaries.md) to continue discovery before implementation.
 

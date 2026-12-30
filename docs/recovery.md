@@ -74,3 +74,9 @@ Q333–335. A published revision can be reconstructed from history without a ret
 Q336–338. Validate the candidate against current rules. Only allow corrections needed to resolve blocking validation errors in otherwise intact historical data. Leave warnings and unrelated edits for ordinary proposals. Show corrections in the rollback review and record them in published history. If the second administrator edits a correction, invalidate the initiator's confirmation and require the initiator to review and approve the revised candidate again.
 
 Q339–340. The seven days run from request creation. Edits and repeated reviews never extend the deadline. After expiry retain corrections for 30 days for optional reuse in a new request targeting the same historical revision. Recheck applicability, current permissions and the purge register. Require fresh approvals. Retaining corrections does not extend protection of photos or backups.
+
+## Rejection and rollback notices (Q341–343)
+
+Q341–342. A rejecting administrator must explain the decision in free text. Keep the reason in the request history for administrators. Extend Q340 to rejection. Retain corrections for 30 days after rejection and show the prior reason when reusing them for the same revision. Repeat all checks and approvals in a new request.
+
+Q343. After a successful rollback notify all active users without personal details or confidential reasons. Give affected authors a separate view of the impact on their own work subject to current privacy. See [family access](access.md) for proposing selected changes again.

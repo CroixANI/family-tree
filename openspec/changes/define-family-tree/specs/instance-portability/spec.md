@@ -146,3 +146,17 @@ The system SHALL expire requests seven days after creation regardless of edits o
 #### Scenario: Reusing corrections after expiry
 - **WHEN** an administrator chooses to reuse retained corrections within that period
 - **THEN** require a new request for the same historical revision, recheck applicability, permissions and the purge register and obtain all approvals again
+
+### Requirement: Rejected rollback requests
+The system SHALL require a free-text reason for rejection, retain it in administrator-visible request history and retain corrections for 30 days after rejection.
+
+#### Scenario: Corrections reused after rejection
+- **WHEN** an administrator reuses retained corrections for the same revision within 30 days of rejection
+- **THEN** show the prior reason and require a new request with all checks and approvals repeated
+
+### Requirement: Rollback notifications
+The system SHALL notify all active users after a successful rollback without disclosing personal details or confidential reasons.
+
+#### Scenario: An author's published work was affected
+- **WHEN** the author opens the impact details
+- **THEN** show the effects on their own contributions subject to current privacy restrictions
